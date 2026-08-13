@@ -18,15 +18,15 @@ After deployment, replace the relative entries in `sitemap.xml` with the product
 set these app environment values:
 
 ```text
-EXPO_PUBLIC_PRIVACY_POLICY_URL=https://your-domain/privacy/
-EXPO_PUBLIC_TERMS_URL=https://your-domain/terms/
+EXPO_PUBLIC_PRIVACY_POLICY_URL=https://peplix-privacy-policy-eg37.vercel.app/privacy/
+EXPO_PUBLIC_TERMS_URL=https://peplix-privacy-policy-eg37.vercel.app/terms/
 ```
 
-Use `https://your-domain/delete-account/` for Google Play's account deletion URL and
-`https://your-domain/support/` for the store support URL.
+Use `https://peplix-privacy-policy-eg37.vercel.app/delete-account/` for Google Play's account deletion URL and
+`https://peplix-privacy-policy-eg37.vercel.app/support/` for the store support URL.
 
 ## Before production
 
-The current public contact address is `qubsetups@gmail.com`. Replace it everywhere if Edge Hog
+The current public contact address is `supernaturalbrian@gmail.com`. Replace it everywhere if Edge Hog
 adopts a dedicated support/privacy address. Have qualified counsel review the policy and terms for
 the operator's legal entity, jurisdiction and target markets.
